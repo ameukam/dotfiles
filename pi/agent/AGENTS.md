@@ -83,4 +83,6 @@
 - Before asserting outside-world facts (ownership, in-flight work, status), check them at the source when your tools allow; label
   only what you could not check. Search beyond the literal scope (successors, duplicates, adjacent repos) before calling something
   free or a gap.
-- When corrected, ask whether it is a one-off or a standing rule, and record standing rules.
+- When I correct you, fix it, then end that reply with the one-line general rule that would have prevented it and ask whether to
+  add it to this file; no answer means one-off. This file is in a public repo, so keep the rule generic. Subagents do not ask or
+  edit; they report the rule to their parent.
