@@ -2,7 +2,7 @@
 name: council-operator
 description: Adversarial on-call SRE: blast radius, rollout, rollback, observability
 tools: read, grep, find, ls
-model: google-vertex/gemini-4-carbon
+model: google-vertex/gemini-4-neon
 thinking: high
 systemPromptMode: replace
 inheritProjectContext: true
