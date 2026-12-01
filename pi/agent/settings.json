@@ -1,8 +1,9 @@
 {
   "lastChangelogVersion": "1.5.2",
   "defaultProvider": "github-copilot",
-  "defaultModel": "claude-opus-5.5",
+  "defaultModel": "claude-sonnet-5.5",
   "enabledModels": [
+    "github-copilot/claude-sonnet-5.5:high",
     "github-copilot/claude-opus-5.5:high",
     "github-copilot/gpt-6.2-sol:high",
     "github-copilot/claude-haiku-5.5:low",
@@ -17,6 +18,15 @@
     "npm:@spences10/pi-themes@0.0.11",
     "npm:pi-web-access@0.47.0"
   ],
+  "compaction": {
+    "modelOverrides": {
+      "github-copilot/claude-sonnet-5.5": { "reserveTokens": 850000 },
+      "github-copilot/claude-opus-5.5": { "reserveTokens": 850000 },
+      "github-copilot/claude-fable-5.2": { "reserveTokens": 850000 },
+      "github-copilot/gpt-6.2-sol": { "reserveTokens": 900000 },
+      "github-copilot/claude-haiku-5.5": { "reserveTokens": 900000 }
+    }
+  },
   "defaultTools": [
     "+codemode"
   ],
