@@ -1,5 +1,5 @@
 # Included from gitconfig for big monorepos (kubernetes/kubernetes, test-infra, website...)
-[core]
-	fsmonitor = true
+# Avoid core.fsmonitor here: cold daemon start takes ~1.1s and trips Starship's 500ms
+# timeout, while untrackedCache + manyFiles runs cold and warm in ~40ms on APFS/NVMe.
 [feature]
 	manyFiles = true
