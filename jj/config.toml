@@ -26,7 +26,6 @@ key = "~/.ssh/id_ed25519.pub"
 backends.ssh.allowed-signers = "~/.config/git/allowed_signers"
 
 [git]
-sign-on-push = true
 # Fetch from both, push only to your fork. Override per repo with `jj config set --repo`.
 fetch = ["upstream", "origin"]
 push = "origin"
@@ -57,6 +56,8 @@ concat(
 
 # ---------------------------------------------------------------- revsets
 [revsets]
+# Sign mutable own commits lazily at push time (replaces deprecated git.sign-on-push)
+git-sign-on-push = "~signed() & mine()"
 # `jj bookmark advance` / `jj tug` moves the bookmark to the closest pushable commit
 bookmark-advance-to = "closest_pushable(@)"
 
