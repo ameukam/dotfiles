@@ -69,7 +69,14 @@
   generated files instead of hand-editing them.
 - Use the repo's declared toolchain and lockfile; never introduce a second package manager.
 - Test the behavior you change; no trivial tests just to pad coverage.
+- In negative tests, assert the specific error type, sentinel, or field rather than bare `err != nil`.
 - Run the smallest relevant tests and say exactly what ran. Prefer real behavior over mocks.
+- Never write provider restriction tables, compatibility matrices, or defensive normalization for external API behavior from memory:
+  link to upstream docs, and only handle external API behavior verified in live output or existing code.
+- Before changing a function or removing behavior, trace its callers, match adjacent sibling patterns, and search the repo for
+  comments, env vars, or docs that existed only for the old behavior.
+- When a change relies on external or cloud API round-trip behavior that mocks echo verbatim, verify it against the real API or
+  explicitly label it unverified and keep the PR draft.
 
 ## Answers
 
