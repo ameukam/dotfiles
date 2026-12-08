@@ -34,6 +34,8 @@
 - Nothing about my machine, accounts, employer, or private projects goes into commits, PRs, issues, comments, or files in a public
   repo. Check the repo's visibility first.
 - Never print, export, or commit secrets. Scope them to the one command that needs them.
+- Never read shell history or other personal dotfiles to infer how something was done; use the artifact's own metadata or repo
+  files, or ask.
 
 ## Git and PRs
 
@@ -47,7 +49,8 @@
 - Linear history: rebase, no merge commits. No `reset --hard` unless I ask. Never push to `upstream` or force-push a default branch.
 - PR descriptions must not read like AI slop. Skip the template unless a bot needs a field (for example the release-note block in
   kubernetes/kubernetes). Write a few plain sentences: what changed, why, how it was tested. No headings, emoji, file-by-file lists,
-  or "This PR...". Upstream PRs get one line disclosing AI assistance.
+  or "This PR...". Upstream PRs get one line disclosing AI assistance. Give only the reason for the change, any behavior a
+  reviewer could trip on, and the one test that proves it; leave out counts, lists of removed items, and lists of every check run.
 - Kubernetes repos: new files use the header `Copyright The Kubernetes Authors.` with no year. Commit messages and PR titles must not
   contain issue-closing keywords (`Fixes #N`) or `#N` references; put those in the PR body.
 
