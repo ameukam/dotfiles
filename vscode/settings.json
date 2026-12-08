@@ -230,5 +230,6 @@
   },
   "githubPullRequests.pullBranch": "never",
   "workbench.activityBar.location": "hidden",
-  "github.copilot.nextEditSuggestions.enabled": true
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "gitlens.graph.details.location": "auto"
 }
