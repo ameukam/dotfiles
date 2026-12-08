@@ -2,7 +2,7 @@
 name: council-redteam
 description: Adversarial attacker: finds how a proposal breaks, gets abused, or fails
 tools: read, grep, find, ls
-model: github-copilot/gpt-6.2-sol
+model: google-vertex/gemini-4-carbon
 thinking: high
 systemPromptMode: replace
 inheritProjectContext: true
